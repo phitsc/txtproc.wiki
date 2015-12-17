@@ -1,6 +1,7 @@
 Todo
 
 - [ ] Trim to size
+- [ ] Keep words
 - [ ] Support escape characters (\t, \n)
 - [x] Highlight word multiplication
 - [x] Web - Twitter
