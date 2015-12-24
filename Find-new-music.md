@@ -93,9 +93,9 @@ First, you need to make this list available to **txtproc** for processing. The e
 
 We use the following three processing functions for the final result:
 
-1. Remove empty lines to make the list more compact
-2. Remove the release dates (because they interfere with step 3)
-3. Sort the list by first number found on each line
+1. RemoveEmptyLines to make the list more compact
+2. ReplaceRegex to remove the release dates (because they interfere with step 3)
+3. SortLinesByNumber to sort the list by first number found on each line
 
 The three steps can be used in a pipeline like this:
 
@@ -107,3 +107,33 @@ on Windows:
 
 `./txtproc -v -eremoveemptylines | ./txtproc -ereplaceregex -p"July \d+" -p" " | ./txtproc -esortlinebynumber`
 
+which results in:
+
+> Black Veil Brides, 'Alive and Burning' DVD (>>> <<<)  44.8% 
+> Symphony X, 'Underworld' (>>> <<<)  19.86% 
+> Between the Buried and Me, 'Coma Ecliptic' (>>> <<<)  8.19% 
+> Lamb of God, 'VII: Sturm und Drang' (>>> <<<)  7.56% 
+> Cradle of Filth, 'Hammer of the Witches' (>>> <<<)  4.94% 
+> Awaken the Empire, 'Aurora' (>>> <<<)  4.7% 
+> Joe Satriani, 'Shockwave Supernova' (>>> <<<)  2.34% 
+> We Came as Romans, 'We Came as Romans' (>>> <<<)  1.7% 
+> Bobaflex, 'Anything That Moves' (>>> <<<)  1.64% 
+> Teenage Time Killers, 'Greatest Hits, Vol. 1' (>>> <<<)  0.13% 
+> Finger Eleven, 'Five Crooked Lines' (>>> <<<)  0.86% 
+> DragonForce, 'In the Line of Fire' DVD (>>> <<<)  0.61% 
+> Gus G., 'Brand New Revolution' (>>> <<<)  0.58% 
+> Northlane, 'Node' (>>> <<<)  0.44% 
+> Powerwolf, 'Blessed and Possessed' (>>> <<<)  0.35% 
+> Blacklist Union, 'Back to Momo' (>>> <<<)  0.28% 
+> Kataklysm, 'Of Gods and Ghosts' (>>> <<<)  0.24% 
+> Death Angel, 'A Thrashumentary' DVD (>>> <<<)  0.16% 
+> George Lynch, 'Shadow Train' (>>> <<<)  0.14% 
+> Xandria, 'Fire and Ashes' EP (>>> <<<)  0.12% 
+> Unleash the Archers, 'Time Stands Still' (>>> <<<)  0.1% 
+> Year of the Goat, 'The Unspeakable' (>>> <<<)  0.07% 
+> Highly Suspect, 'Mister Asylum' (>>> <<<)  0.07% 
+> Glowsun, 'Beyond the Wall of Time' (>>> <<<)  0.04% 
+> Hope Drone, 'Cloak of Ash' (>>> <<<)  0.02% 
+> Deathrite, 'Revelation of Chaos' (>>> <<<)  0.02% 
+> Kronos, 'Arisen New Era' (>>> <<<)  0.02% 
+> Read More: Vote for the Most Anticipated Release of >>> <<<! | http://loudwire.com/vote-for-the-most-anticipated-release-of-july-2015/?trackback=tsmclipWhat Is the Most Anticipated Release of >>> <<<? (Poll Closed)
