@@ -109,7 +109,7 @@ on Windows:
 
 which results in:
 
-> Black Veil Brides, 'Alive and Burning' DVD (>>> <<<)  44.8% 
+> Black Veil Brides, 'Alive and Burning' DVD (>>> <<<)  44.8%
 > Symphony X, 'Underworld' (>>> <<<)  19.86% 
 > Between the Buried and Me, 'Coma Ecliptic' (>>> <<<)  8.19% 
 > Lamb of God, 'VII: Sturm und Drang' (>>> <<<)  7.56% 
