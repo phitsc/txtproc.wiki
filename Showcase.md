@@ -1,1 +1,1 @@
-* Find new music
+* [Find new music](https://github.com/phitsc/txtproc/wiki/Find-new-music)
