@@ -1,1 +1,1 @@
-FindNewMusic
+[Find new music]
